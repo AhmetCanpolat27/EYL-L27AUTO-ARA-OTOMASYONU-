@@ -1,39 +1,40 @@
 # EYLÜL 27 AUTO
 
-EYLÜL 27 AUTO, Streamlit ile hazırlanmış modern görünümlü bir araç ilan arayüzüdür.  
-Tarayıcıda çalışır ve otomobil, SUV, arazi, pickup, motosiklet ve ticari araç kategorilerine göre araç listeleme ve filtreleme yapar.
+EYLÜL 27 AUTO is a modern and stylish vehicle listing interface built with Streamlit.  
+This project allows users to browse and filter listings across multiple vehicle categories such as cars, SUVs, off-road vehicles, pickups, motorcycles, and commercial vehicles.
 
-## Özellikler
+## Features
 
-- Siyah premium tema
-- Açık tema seçeneği
-- Sol tarafta kategori menüsü
-- Marka seçimi
-- Filtreleme sistemi
-  - kilometre
-  - motor hacmi
-  - renk
-  - vites türü
-  - yakıt türü
-  - fiyat aralığı
-  - ilan durumu
-- Araç kartları
-- Detay görüntüleme
-- İletişim alanı
-- Güvenli yapı
-  - API key yok
-  - gizli bilgi yok
-  - harici şifre yok
+- Vehicle listing by category
+- Brand-based filtering
+- Model / title search
+- Mileage filtering
+- Engine size filtering
+- Color selection
+- Transmission type selection
+- Fuel type selection
+- Listing status filter
+- Price range filter
+- Light / dark theme option
+- Modern card-based interface
+- Expandable vehicle detail sections
+- Contact information section
 
-## Kullanılan Teknolojiler
+## Technologies Used
 
 - Python
 - Streamlit
 - Pandas
+- HTML / CSS
 
-## Kurulum
+## Project Purpose
 
-Önce gerekli paketleri yükleyin:
+This project was created to demonstrate a vehicle gallery / listing platform interface with a clean and modern design.  
+It is also suitable as a portfolio project that showcases UI design, filtering logic, and interactive web app development with Python.
+
+## How to Run
+
+Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
