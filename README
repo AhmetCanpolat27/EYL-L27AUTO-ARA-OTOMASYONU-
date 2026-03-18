@@ -1,0 +1,39 @@
+# EYLÜL 27 AUTO
+
+EYLÜL 27 AUTO, Streamlit ile hazırlanmış modern görünümlü bir araç ilan arayüzüdür.  
+Tarayıcıda çalışır ve otomobil, SUV, arazi, pickup, motosiklet ve ticari araç kategorilerine göre araç listeleme ve filtreleme yapar.
+
+## Özellikler
+
+- Siyah premium tema
+- Açık tema seçeneği
+- Sol tarafta kategori menüsü
+- Marka seçimi
+- Filtreleme sistemi
+  - kilometre
+  - motor hacmi
+  - renk
+  - vites türü
+  - yakıt türü
+  - fiyat aralığı
+  - ilan durumu
+- Araç kartları
+- Detay görüntüleme
+- İletişim alanı
+- Güvenli yapı
+  - API key yok
+  - gizli bilgi yok
+  - harici şifre yok
+
+## Kullanılan Teknolojiler
+
+- Python
+- Streamlit
+- Pandas
+
+## Kurulum
+
+Önce gerekli paketleri yükleyin:
+
+```bash
+pip install -r requirements.txt
